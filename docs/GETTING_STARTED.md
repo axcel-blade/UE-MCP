@@ -17,4 +17,4 @@ uv run python scripts/install_plugin.py --project "D:\Path\To\YourProject.uproje
 
 Recommended first workflow prompt: `unreal_scene_builder`.
 
-Install site: [https://axcel-blade.github.io/UE-MCP/](https://axcel-blade.github.io/UE-MCP/)
+Install site: [https://axcel-blade.github.io/Unreal-Engine-MCP/](https://axcel-blade.github.io/Unreal-Engine-MCP/)

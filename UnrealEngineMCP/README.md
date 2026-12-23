@@ -35,4 +35,4 @@ From the repo root (preferred):
 uv run python scripts/install_plugin.py --project "D:\Path\To\YourProject.uproject"
 ```
 
-Project docs / one-liner install: [https://axcel-blade.github.io/UE-MCP/](https://axcel-blade.github.io/UE-MCP/) · [docs/INSTALLATION.md](../docs/INSTALLATION.md)
+Project docs / one-liner install: [https://axcel-blade.github.io/Unreal-Engine-MCP/](https://axcel-blade.github.io/Unreal-Engine-MCP/) · [docs/INSTALLATION.md](../docs/INSTALLATION.md)

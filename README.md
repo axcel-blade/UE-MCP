@@ -1,9 +1,9 @@
 # Unreal Engine MCP
 
-[![CI](https://github.com/axcel-blade/UE-MCP/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/axcel-blade/UE-MCP/actions/workflows/ci.yml)
-[![CD](https://github.com/axcel-blade/UE-MCP/actions/workflows/cd.yml/badge.svg)](https://github.com/axcel-blade/UE-MCP/actions/workflows/cd.yml)
-[![Pages](https://github.com/axcel-blade/UE-MCP/actions/workflows/pages.yml/badge.svg?branch=develop)](https://github.com/axcel-blade/UE-MCP/actions/workflows/pages.yml)
-[![Latest release](https://img.shields.io/github/v/release/axcel-blade/UE-MCP?display_name=tag&logo=github)](https://github.com/axcel-blade/UE-MCP/releases/latest)
+[![CI](https://github.com/axcel-blade/Unreal-Engine-MCP/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/axcel-blade/Unreal-Engine-MCP/actions/workflows/ci.yml)
+[![CD](https://github.com/axcel-blade/Unreal-Engine-MCP/actions/workflows/cd.yml/badge.svg)](https://github.com/axcel-blade/Unreal-Engine-MCP/actions/workflows/cd.yml)
+[![Pages](https://github.com/axcel-blade/Unreal-Engine-MCP/actions/workflows/pages.yml/badge.svg?branch=develop)](https://github.com/axcel-blade/Unreal-Engine-MCP/actions/workflows/pages.yml)
+[![Latest release](https://img.shields.io/github/v/release/axcel-blade/Unreal-Engine-MCP?display_name=tag&logo=github)](https://github.com/axcel-blade/Unreal-Engine-MCP/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-c4f82a)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![uv](https://img.shields.io/badge/packaging-uv-DE5FE9?logo=uv&logoColor=white)](https://docs.astral.sh/uv/)
@@ -46,18 +46,18 @@ See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) for honest co
 
 ## Quick start
 
-Install site (Astro / GitHub Pages): [axcel-blade.github.io/UE-MCP](https://axcel-blade.github.io/UE-MCP/)
+Install site (Astro / GitHub Pages): [axcel-blade.github.io/Unreal-Engine-MCP](https://axcel-blade.github.io/Unreal-Engine-MCP/)
 
 **Windows (PowerShell)** — one liner:
 
 ```powershell
-irm https://axcel-blade.github.io/UE-MCP/install.ps1 | iex
+irm https://axcel-blade.github.io/Unreal-Engine-MCP/install.ps1 | iex
 ```
 
 **macOS / Linux:**
 
 ```bash
-curl -LsSf https://axcel-blade.github.io/UE-MCP/install.sh | sh
+curl -LsSf https://axcel-blade.github.io/Unreal-Engine-MCP/install.sh | sh
 ```
 
 Or from a local clone with uv:

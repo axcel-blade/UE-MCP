@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # UnrealEngineMCP remote installer (macOS / Linux)
 # Usage:
-#   curl -LsSf https://axcel-blade.github.io/UE-MCP/install.sh | sh
+#   curl -LsSf https://axcel-blade.github.io/Unreal-Engine-MCP/install.sh | sh
 
 set -euo pipefail
 
-REPO_URL="https://github.com/axcel-blade/UE-MCP.git"
+REPO_URL="https://github.com/axcel-blade/Unreal-Engine-MCP.git"
 BRANCH="${UE_MCP_BRANCH:-main}"
 INSTALL_DIR="${UE_MCP_HOME:-$HOME/UE-MCP}"
 

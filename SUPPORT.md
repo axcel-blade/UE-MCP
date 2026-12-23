@@ -4,7 +4,7 @@
 
 1. Read the docs:
    - [README.md](README.md)
-   - Install site: [axcel-blade.github.io/UE-MCP](https://axcel-blade.github.io/UE-MCP/)
+   - Install site: [axcel-blade.github.io/Unreal-Engine-MCP](https://axcel-blade.github.io/Unreal-Engine-MCP/)
    - [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)
    - [docs/INSTALLATION.md](docs/INSTALLATION.md)
    - [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
