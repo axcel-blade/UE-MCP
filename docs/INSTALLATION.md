@@ -12,18 +12,18 @@ Do **not** use `pip install` for this project. Use `uv sync` / `uv run`.
 
 ## One-line install (GitHub Pages)
 
-Site: [https://axcel-blade.github.io/UE-MCP/](https://axcel-blade.github.io/UE-MCP/)
+Site: [https://axcel-blade.github.io/Unreal-Engine-MCP/](https://axcel-blade.github.io/Unreal-Engine-MCP/)
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://axcel-blade.github.io/UE-MCP/install.ps1 | iex
+irm https://axcel-blade.github.io/Unreal-Engine-MCP/install.ps1 | iex
 ```
 
 **macOS / Linux:**
 
 ```bash
-curl -LsSf https://axcel-blade.github.io/UE-MCP/install.sh | sh
+curl -LsSf https://axcel-blade.github.io/Unreal-Engine-MCP/install.sh | sh
 ```
 
 On Windows, the installer also installs Git, uv, Python, Node.js and pnpm if they are missing. On macOS and Linux it installs uv, which provides Python.
@@ -90,7 +90,7 @@ uv run python scripts/test_connection.py
 4. Enable **Unreal Engine MCP** (+ Editor Scripting Utilities) and restart
 5. Confirm Output Log: bridge listening on `127.0.0.1:55557`
 
-Or download `UnrealEngineMCP-plugin-*.zip` from the [latest GitHub Release](https://github.com/axcel-blade/UE-MCP/releases/latest) when available.
+Or download `UnrealEngineMCP-plugin-*.zip` from the [latest GitHub Release](https://github.com/axcel-blade/Unreal-Engine-MCP/releases/latest) when available.
 
 ## MCP clients
 
@@ -135,7 +135,7 @@ uv run python scripts/uninstall.py --project "D:\Games\MyProject\MyProject.uproj
 
 1. Repo **Settings → Pages**
 2. **Source**: GitHub Actions
-3. Set the repository **Website** to `https://axcel-blade.github.io/UE-MCP/`
+3. Set the repository **Website** to `https://axcel-blade.github.io/Unreal-Engine-MCP/`
 4. Push to `develop` or `main` (or run the **Pages** workflow manually)
 
 The site is an **Astro** app in `site/` managed with **pnpm**. The Pages workflow runs `pnpm install --frozen-lockfile && pnpm build` and deploys `site/dist`.
@@ -172,7 +172,7 @@ Build args (optional):
 ```bash
 docker build \
   --build-arg ASTRO_SITE=https://axcel-blade.github.io \
-  --build-arg ASTRO_BASE=/UE-MCP \
+  --build-arg ASTRO_BASE=/Unreal-Engine-MCP \
   -t unreal-engine-mcp-site \
   .
 ```

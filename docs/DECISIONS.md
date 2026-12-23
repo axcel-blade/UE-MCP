@@ -56,12 +56,12 @@
 ## D009 — Astro Pages install site + UTF-8 installers
 
 **Date:** 2026-11-19  
-**Decision:** Ship an Astro + pnpm site under `site/` on GitHub Pages (`/UE-MCP`), with remote `install.ps1` / `install.sh` (UTF-8 no BOM) and local `installers/*`, mirroring Blender-MCP. Protect `main` / `develop` with PR + review rules.  
+**Decision:** Ship an Astro + pnpm site under `site/` on GitHub Pages (`/Unreal-Engine-MCP`), with remote `install.ps1` / `install.sh` (UTF-8 no BOM) and local `installers/*`, mirroring Blender-MCP. Protect `main` / `develop` with PR + review rules.  
 **Rationale:** One-liner onboarding, consistent maintainer UX across axcel-blade MCP repos, and safer default branches.  
 **Consequences:** Pages workflow must stay green when `site/**` changes; PowerShell installers must never gain a UTF-8 BOM.
 
 ## D010 — Repository website / About metadata
 
 **Date:** 2026-11-19  
-**Decision:** Set GitHub repository homepage to `https://axcel-blade.github.io/UE-MCP/` and enable Pages via GitHub Actions.  
+**Decision:** Set GitHub repository homepage to `https://axcel-blade.github.io/Unreal-Engine-MCP/` and enable Pages via GitHub Actions.  
 **Rationale:** Same discoverability pattern as Blender-MCP (About → Website).
