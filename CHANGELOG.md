@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- The Windows installer now works on a computer with the default PowerShell script policy, where installing pnpm was blocked.
+- The Windows installer can install uv without winget on a computer with the default PowerShell script policy.
+- The Windows installer no longer accepts the Microsoft Store placeholder as Python.
+- The Windows installer installs pnpm 10 instead of the newest one.
+- The Windows installer keeps the PATH entries of the current session after it installs a program.
+- The Windows installers stop with an error when `uv sync` fails, instead of reporting success.
+
 ## [1.2.0] - 2026-11-23
 
 ### Added
