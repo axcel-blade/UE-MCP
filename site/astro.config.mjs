@@ -2,7 +2,7 @@ import { defineConfig } from "astro/config";
 
 // GitHub Pages defaults; override with ASTRO_SITE / ASTRO_BASE (e.g. Docker).
 const site = process.env.ASTRO_SITE || "https://axcel-blade.github.io";
-const base = process.env.ASTRO_BASE || "/UE-MCP";
+const base = process.env.ASTRO_BASE || "/Unreal-Engine-MCP";
 
 export default defineConfig({
   site,

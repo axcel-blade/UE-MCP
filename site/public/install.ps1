@@ -1,11 +1,11 @@
 # UnrealEngineMCP remote installer for Windows
 # Usage:
-#   irm https://axcel-blade.github.io/UE-MCP/install.ps1 | iex
+#   irm https://axcel-blade.github.io/Unreal-Engine-MCP/install.ps1 | iex
 # Save this file as UTF-8 without BOM. A BOM breaks irm|iex on Windows PowerShell 5.1.
 
 $ErrorActionPreference = "Stop"
 
-$RepoUrl = "https://github.com/axcel-blade/UE-MCP.git"
+$RepoUrl = "https://github.com/axcel-blade/Unreal-Engine-MCP.git"
 $Branch = if ($env:UE_MCP_BRANCH) { $env:UE_MCP_BRANCH } else { "main" }
 $InstallDir = if ($env:UE_MCP_HOME) {
     $env:UE_MCP_HOME

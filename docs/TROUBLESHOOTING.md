@@ -42,7 +42,7 @@ If you still see the dialog (older plugin install):
 
 - Enable **Settings → Pages → Source: GitHub Actions**.
 - Ensure `site/` is on `main` and the **Pages** deploy job succeeded (builds also run on `develop`).
-- Website URL: [https://axcel-blade.github.io/UE-MCP/](https://axcel-blade.github.io/UE-MCP/)
+- Website URL: [https://axcel-blade.github.io/Unreal-Engine-MCP/](https://axcel-blade.github.io/Unreal-Engine-MCP/)
 
 ## Tools return unsupported
 

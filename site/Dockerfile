@@ -12,7 +12,7 @@ RUN pnpm install --frozen-lockfile
 COPY . .
 
 # Docker local default: site at http://localhost:8080/
-# Pass ASTRO_BASE=/UE-MCP for GitHub Pages path parity.
+# Pass ASTRO_BASE=/Unreal-Engine-MCP for GitHub Pages path parity.
 ARG ASTRO_SITE=http://localhost:8080
 ARG ASTRO_BASE=/
 ENV ASTRO_SITE=$ASTRO_SITE \
