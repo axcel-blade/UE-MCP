@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-23
+
 ### Fixed
 
 - The one-line install commands work again. The website moved to https://axcel-blade.github.io/Unreal-Engine-MCP/ when the repository was renamed, and the old address stopped working.
